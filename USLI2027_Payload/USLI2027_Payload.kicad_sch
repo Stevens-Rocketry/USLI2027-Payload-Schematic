@@ -3762,6 +3762,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x09"
 			(pin_names
 				(offset 1.016)
@@ -4152,6 +4339,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 59.69) (xy 34.29 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "097dab8d-beb8-4e30-ae34-a75b0f07e595")
+	)
+	(wire
+		(pts
 			(xy 152.4 154.94) (xy 157.48 154.94)
 		)
 		(stroke
@@ -4159,6 +4356,16 @@
 			(type default)
 		)
 		(uuid "13055a35-efdf-40be-8cf2-6f2efc06db02")
+	)
+	(wire
+		(pts
+			(xy 29.21 54.61) (xy 38.1 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1dedf9d4-ac81-4bc0-baa0-a967f4d22c4e")
 	)
 	(polyline
 		(pts
@@ -4169,6 +4376,16 @@
 			(type default)
 		)
 		(uuid "2040bec7-bf8c-4296-9373-aff317ece1d0")
+	)
+	(wire
+		(pts
+			(xy 218.44 111.76) (xy 227.33 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d81550-d543-4b76-94d2-9a6bfea92c3b")
 	)
 	(wire
 		(pts
@@ -4212,6 +4429,16 @@
 	)
 	(polyline
 		(pts
+			(xy 12.7 63.5) (xy 45.72 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5897deb5-edbf-4433-81d5-8614f7f2f9ff")
+	)
+	(polyline
+		(pts
 			(xy 45.72 12.7) (xy 45.72 45.72)
 		)
 		(stroke
@@ -4229,6 +4456,26 @@
 			(type default)
 		)
 		(uuid "8f59a9e2-807e-429b-b378-e970cf08244f")
+	)
+	(polyline
+		(pts
+			(xy 45.72 45.72) (xy 45.72 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fdbe945-8001-47ef-9445-4d6d58a38d24")
+	)
+	(wire
+		(pts
+			(xy 218.44 116.84) (xy 227.33 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8225c06-4a98-4876-b049-6a9c47587c42")
 	)
 	(wire
 		(pts
@@ -4270,6 +4517,16 @@
 		)
 		(uuid "da4d1b59-67ad-488c-8a5d-63ce87fead83")
 	)
+	(wire
+		(pts
+			(xy 29.21 57.15) (xy 38.1 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebae9d5b-aaf0-4ef2-965b-c33d6d6c0a84")
+	)
 	(label "IMU INT"
 		(at 38.1 39.37 180)
 		(effects
@@ -4279,6 +4536,26 @@
 			(justify right bottom)
 		)
 		(uuid "2b82e1cf-b2d4-47a5-95ed-c75535c5ac89")
+	)
+	(label "UART RX"
+		(at 38.1 54.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "303f6f0a-a1ee-406d-b6e9-5798b68c8df5")
+	)
+	(label "UART TX"
+		(at 38.1 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "36d9949b-7f0f-4756-8e6d-e40bf3976597")
 	)
 	(label "SDA"
 		(at 34.29 31.75 180)
@@ -4309,6 +4586,16 @@
 			(justify right bottom)
 		)
 		(uuid "6dccb6e1-e0ed-41c2-b1da-1774e6d4ad02")
+	)
+	(label "UART TX"
+		(at 227.33 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f430eae-65f6-4715-9de3-d8a4aa597145")
 	)
 	(label "SCL"
 		(at 34.29 29.21 180)
@@ -4360,6 +4647,16 @@
 		)
 		(uuid "ae5e3e93-0419-4179-85f7-b81dc0d55a2c")
 	)
+	(label "UART RX"
+		(at 227.33 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6d9b425-81e0-4582-96ac-8ee2ffcff700")
+	)
 	(label "GND"
 		(at 152.4 48.26 0)
 		(effects
@@ -4369,6 +4666,16 @@
 			(justify left bottom)
 		)
 		(uuid "e69895d2-2216-4dce-ad69-dfb734b062da")
+	)
+	(label "GND"
+		(at 34.29 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe55912d-7ce7-453f-97b3-21abf629584e")
 	)
 	(symbol
 		(lib_id "CM4IO:ComputeModule4-CM4")
@@ -5855,6 +6162,90 @@
 			(project "USLI2027_Payload"
 				(path "/8637399c-5e5b-4647-ac0d-6b90ac86b6f8"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 24.13 57.15 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa20f40c-a099-4588-a364-6c9db6e0a68f")
+		(property "Reference" "J2"
+			(at 24.13 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DSUN USB To TTL"
+			(at 24.13 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 24.13 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "16d6db5c-3644-4e49-aca8-cbe4714af249")
+		)
+		(pin "1"
+			(uuid "36ce3f18-eac0-40fd-a24a-4b82f0c03fc3")
+		)
+		(pin "2"
+			(uuid "b80ca23c-570f-4cce-bb63-dcffeadd3f59")
+		)
+		(instances
+			(project "USLI2027_Payload"
+				(path "/8637399c-5e5b-4647-ac0d-6b90ac86b6f8"
+					(reference "J2")
 					(unit 1)
 				)
 			)
