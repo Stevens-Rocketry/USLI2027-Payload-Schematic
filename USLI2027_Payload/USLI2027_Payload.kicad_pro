@@ -430,7 +430,7 @@
         "uuid": "8637399c-5e5b-4647-ac0d-6b90ac86b6f8"
       }
     ],
-    "used_designators": "Module1",
+    "used_designators": "J1,Module1",
     "variants": []
   },
   "sheets": [
